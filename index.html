@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vairo UF erbjuder noggrann och professionell bilvård. Skicka en bokningsförfrågan redan idag.">
+  <meta name="theme-color" content="#090b0e">
+  <title>Vairo UF | Premium bilvård</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#hem" aria-label="Vairo UF startsida">VAIRO<span> UF</span></a>
+      <button class="menu-toggle" type="button" aria-label="Öppna meny" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Huvudmeny">
+        <a href="#hem">Hem</a>
+        <a href="#tjanster">Tjänster</a>
+        <a href="#om-oss">Om oss</a>
+        <a href="#bokning">Bokning</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hem">
+      <div class="hero-glow"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">VAIRO UF · PREMIUM BILVÅRD</p>
+        <h1>Din bil.<br><span>Vår passion.</span></h1>
+        <p class="hero-text">Vi ger din bil den omsorg den förtjänar. Noggrant arbete, känsla för detaljer och ett resultat du märker.</p>
+        <a class="button button-light" href="#bokning">Boka behandling <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-bottom"><span>DETALJERNA GÖR SKILLNAD</span><span>01 / 04</span></div>
+    </section>
+
+    <section class="section" id="tjanster">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">VAD VI ERBJUDER</p>
+          <h2>Bilvård med <span>precision.</span></h2>
+          <p class="muted">Välj behandlingen som passar din bil och dess behov.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Utvändig bilvård</h3>
+            <p>En noggrann rengöring av bilens utsida för ett rent och välvårdat intryck.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Invändig bilvård</h3>
+            <p>Vi fräschar upp kupén och tar hand om ytorna där du spenderar din tid.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Helhetsbehandling</h3>
+            <p>En mer komplett genomgång av både bilens interiör och exteriör.</p>
+          </article>
+        </div>
+        <p class="small-note">Pris och behandlingens omfattning bekräftas i samband med bokningsförfrågan.</p>
+      </div>
+    </section>
+
+    <section class="section about-section" id="om-oss">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">OM VAIRO UF</p>
+          <h2>Vi bryr oss om<br><span>varje detalj.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>Vairo UF arbetar med bilvård och vill ge varje kund ett noggrant utfört resultat. Vårt fokus ligger på kvalitet, service och att ta hand om din bil på bästa sätt.</p>
+          <a class="text-link" href="#bokning">Skicka en förfrågan <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="bokning">
+      <div class="container booking-layout">
+        <div class="booking-intro">
+          <p class="eyebrow">BOKNINGSFÖRFRÅGAN</p>
+          <h2>Redo för en<br><span>renare bil?</span></h2>
+          <p class="muted">Välj en tid i vår bokningskalender. Din förfrågan behöver godkännas av Vairo UF innan bokningen är bekräftad.</p>
+          <div class="booking-note">
+            <strong>Så fungerar det</strong>
+            <p>Skicka din förfrågan via kalendern. Vi granskar önskad tid och återkommer med besked. Större bilar kan behöva extra behandlingstid.</p>
+          </div>
+        </div>
+        <div class="calendar-card">
+          <div class="calendar-top">
+            <span class="calendar-dot"></span>
+            <span>VAIRO UF · BOKNING</span>
+          </div>
+          <div id="cal-booking">
+            <h3>Boka din bilvård</h3>
+            <p class="muted">Bokningskalendern visas här när din Cal.com-länk har lagts in.</p>
+            <p class="setup-hint">Cal.com är ännu inte anslutet. Följ instruktionerna i README-filen som ligger i projektmappen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakt">
+    <div class="container footer-content">
+      <a class="brand" href="#hem">VAIRO<span> UF</span></a>
+      <div class="footer-contact">
+        <span>Frågor? Kontakta oss:</span>
+        <a href="mailto:vairouf@outlook.com">vairouf@outlook.com</a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Vairo UF. Alla rättigheter förbehållna.</p>
+    </div>
+  </footer>
+</body>
+</html>
