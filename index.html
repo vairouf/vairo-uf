@@ -80,47 +80,106 @@
       </div>
     </section>
 
-    <section class="section booking-section" id="bokning">
-      <div class="container booking-layout">
-        <div class="booking-intro">
-          <p class="eyebrow">BOKNINGSFÖRFRÅGAN</p>
-          <h2>Redo för en<br><span>renare bil?</span></h2>
-          <p class="muted">Välj en tid i vår bokningskalender. Din förfrågan behöver godkännas av Vairo UF innan bokningen är bekräftad.</p>
-          <div class="booking-note">
-            <strong>Så fungerar det</strong>
-            <p>Skicka din förfrågan via kalendern. Vi granskar önskad tid och återkommer med besked. Större bilar kan behöva extra behandlingstid.</p>
-          </div>
-        </div>
-        <div class="calendar-card">
-          <div class="calendar-top">
-            <span class="calendar-dot"></span>
-            <span>VAIRO UF · BOKNING</span>
-          </div>
-          <div id="cal-booking">
-            <h3>Boka din bilvård</h3>
-            <p class="muted">Bokningskalendern visas här när din Cal.com-länk har lagts in.</p>
-            <p class="setup-hint">Cal.com är ännu inte anslutet. Följ instruktionerna i README-filen som ligger i projektmappen.</p>
-          </div>
-        </div>
+<section class="section booking-section" id="bokning">
+  <div class="container booking-layout">
+
+    <div class="booking-intro">
+      <p class="eyebrow">BOKNINGSFÖRFRÅGAN</p>
+      <h2>Redo för en<br><span>renare bil?</span></h2>
+
+      <p class="muted">
+        Välj en tid i vår bokningskalender.
+        Din förfrågan behöver godkännas av Vairo UF
+        innan bokningen är bekräftad.
+      </p>
+
+      <div class="booking-note">
+        <strong>Så fungerar det</strong>
+        <p>
+          Skicka din förfrågan via kalendern.
+          Vi granskar önskad tid och återkommer med besked.
+          Större bilar kan behöva extra behandlingstid.
+        </p>
       </div>
-      <!-- Cal inline embed code begins -->
-<div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline-rekond"></div>
-<script type="text/javascript">
-  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-Cal("init", "rekond", {origin:"https://app.cal.com"});
-Cal.config = Cal.config || {};
-Cal.config.forwardQueryParams = true;
+    </div>
 
-  Cal.ns.rekond("inline", {
-    elementOrSelector:"#my-cal-inline-rekond",
-    config: {"layout":"month_view","useSlotsViewOnSmallScreen":"true"},
-    calLink: "vairouf/rekond",
-  });
+    <div class="calendar-card">
+      <div class="calendar-top">
+        <span class="calendar-dot"></span>
+        <span>VAIRO UF · BOKNING</span>
+      </div>
 
-  Cal.ns.rekond("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
-  </script>
-  <!-- Cal inline embed code ends -->
-    </section>
+      <!-- Cal.com kalender -->
+      <div
+        id="my-cal-inline-rekond"
+        style="width:100%; min-height:650px; overflow:hidden;">
+      </div>
+
+      <script type="text/javascript">
+        (function (C, A, L) {
+          let p = function (a, ar) { a.q.push(ar); };
+          let d = C.document;
+          C.Cal = C.Cal || function () {
+            let cal = C.Cal;
+            let ar = arguments;
+
+            if (!cal.loaded) {
+              cal.ns = {};
+              cal.q = cal.q || [];
+              d.head.appendChild(
+                d.createElement("script")
+              ).src = A;
+              cal.loaded = true;
+            }
+
+            if (ar[0] === L) {
+              const api = function () {
+                p(api, arguments);
+              };
+              const namespace = ar[1];
+              api.q = api.q || [];
+
+              if (typeof namespace === "string") {
+                cal.ns[namespace] = cal.ns[namespace] || api;
+                p(cal.ns[namespace], ar);
+                p(cal, ["initNamespace", namespace]);
+              } else {
+                p(cal, ar);
+              }
+              return;
+            }
+
+            p(cal, ar);
+          };
+        })(window, "https://app.cal.com/embed/embed.js", "init");
+
+        Cal("init", "rekond", {
+          origin: "https://app.cal.com"
+        });
+
+        Cal.config = Cal.config || {};
+        Cal.config.forwardQueryParams = true;
+
+        Cal.ns.rekond("inline", {
+          elementOrSelector: "#my-cal-inline-rekond",
+          config: {
+            layout: "month_view",
+            useSlotsViewOnSmallScreen: "true"
+          },
+          calLink: "vairouf/rekond"
+        });
+
+        Cal.ns.rekond("ui", {
+          hideEventTypeDetails: false,
+          layout: "month_view"
+        });
+      </script>
+    </div>
+
+  </div>
+</section>
+
+    
   </main>
 
   <footer id="kontakt">
