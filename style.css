@@ -140,6 +140,5 @@ footer { padding: 35px 0; border-top: 1px solid var(--line); background: #080a0d
 }
 #my-cal-inline-rekond {
     width: 100%;
-    min-height: 650px;
-    overflow: hidden;
+    min-height: 500px;
 }
